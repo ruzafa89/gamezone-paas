@@ -1,4 +1,4 @@
-/* Estils generals de GameZone */
+/* Estils generals */
 
 * {
     margin: 0;
@@ -12,8 +12,8 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #10121a;
-    color: #f5f5f5;
+    background-color: #f5f5f2;
+    color: #252a30;
     line-height: 1.6;
 }
 
@@ -29,7 +29,7 @@ input {
 
 .contenidor {
     width: 90%;
-    max-width: 1150px;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
@@ -37,9 +37,9 @@ input {
 /* Capçalera */
 
 .capcalera {
-    background-color: #171a24;
-    border-bottom: 1px solid #292d3a;
-    padding: 20px 0;
+    background-color: #222831;
+    color: white;
+    padding: 18px 0;
 }
 
 .capcalera-contingut {
@@ -50,9 +50,9 @@ input {
 }
 
 .logo {
-    color: #8b75ff;
-    font-size: 25px;
+    font-size: 24px;
     font-weight: bold;
+    color: #f2a45c;
 }
 
 .navegacio {
@@ -61,90 +61,102 @@ input {
 }
 
 .navegacio a {
-    color: #d0d0d8;
-    transition: color 0.3s;
+    color: #e4e6e9;
+    font-size: 14px;
 }
 
 .navegacio a:hover {
-    color: #a895ff;
+    color: #f2a45c;
 }
 
 .frase-capcalera {
-    color: #999eaf;
+    color: #c3c6cb;
     font-size: 13px;
 }
 
 
-/* Portada principal */
+/* Portada */
 
 .portada {
-    background: linear-gradient(120deg, #211c43, #171a2c);
-    padding: 85px 0;
-    border-bottom: 1px solid #292d3a;
+    background-color: #e9e7e1;
+    border-bottom: 1px solid #dedbd3;
+    padding: 75px 0;
 }
 
 .portada-contingut {
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    align-items: center;
+    gap: 50px;
 }
 
 .portada-text {
-    max-width: 650px;
+    max-width: 600px;
 }
 
 .etiqueta {
-    color: #a895ff;
+    color: #b46b32;
     font-size: 12px;
     font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
 }
 
 .portada h1 {
-    font-size: 48px;
+    font-size: 43px;
     line-height: 1.2;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .portada-text > p:not(.etiqueta) {
-    color: #c1c2cf;
-    font-size: 17px;
-    max-width: 550px;
-    margin-bottom: 30px;
+    color: #575d64;
+    font-size: 16px;
+    margin-bottom: 25px;
 }
 
 .boto-principal {
     display: inline-block;
-    background-color: #8065ed;
+    background-color: #d97736;
     color: white;
-    padding: 13px 25px;
-    border-radius: 7px;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 14px;
     font-weight: bold;
-    transition: background-color 0.3s;
 }
 
 .boto-principal:hover {
-    background-color: #684bd4;
+    background-color: #ba622b;
 }
 
 .dibuix-portada {
-    font-size: 145px;
-    background-color: #30285a;
-    width: 230px;
-    height: 230px;
+    width: 260px;
+    height: 190px;
+    background-color: #293744;
+    color: white;
+    border-radius: 7px;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    border-radius: 35px;
+    gap: 8px;
+}
+
+.dibuix-portada span {
+    font-size: 31px;
+    font-weight: bold;
+    color: #f2a45c;
+}
+
+.dibuix-portada strong {
+    font-size: 12px;
+    letter-spacing: 3px;
 }
 
 
 /* Catàleg */
 
 .seccio-cataleg {
-    padding: 75px 0;
+    padding: 65px 0;
 }
 
 .capcalera-seccio {
@@ -152,22 +164,24 @@ input {
     justify-content: space-between;
     align-items: end;
     gap: 20px;
-    margin-bottom: 30px;
+    margin-bottom: 28px;
 }
 
 .capcalera-seccio h2,
 .seccio-sobre h2 {
-    font-size: 30px;
-    margin-bottom: 10px;
+    font-size: 28px;
+    margin-bottom: 8px;
 }
 
 .capcalera-seccio p:not(.etiqueta) {
-    color: #aeb0bd;
+    color: #697078;
+    font-size: 14px;
 }
 
 .recompte-jocs {
-    color: #a895ff;
+    color: #697078;
     font-weight: bold;
+    font-size: 14px;
 }
 
 
@@ -176,173 +190,172 @@ input {
 .controls-cataleg {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    margin-bottom: 22px;
+    gap: 7px;
+    margin-bottom: 18px;
 }
 
 .controls-cataleg label {
-    color: #d7d7df;
     font-size: 14px;
+    font-weight: bold;
 }
 
 .controls-cataleg input {
     width: 100%;
-    max-width: 450px;
-    padding: 13px 15px;
-    border: 1px solid #373b4b;
-    border-radius: 7px;
-    background-color: #191c27;
-    color: white;
+    max-width: 430px;
+    padding: 12px;
+    border: 1px solid #d5d6d3;
+    border-radius: 5px;
+    background-color: white;
+    color: #252a30;
     outline: none;
 }
 
 .controls-cataleg input:focus {
-    border-color: #8b75ff;
+    border-color: #d97736;
 }
 
 .controls-cataleg input::placeholder {
-    color: #858899;
+    color: #92979d;
 }
 
 
-/* Filtres per categoria */
+/* Filtres */
 
 .filtres {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 30px;
+    gap: 9px;
+    margin-bottom: 27px;
 }
 
 .filtre {
-    border: 1px solid #393d4c;
-    background-color: #191c27;
-    color: #d4d4de;
-    padding: 9px 18px;
-    border-radius: 20px;
+    border: 1px solid #d5d6d3;
+    background-color: white;
+    color: #444b52;
+    padding: 8px 17px;
+    border-radius: 5px;
     cursor: pointer;
-    transition: all 0.3s;
 }
 
 .filtre:hover,
 .filtre.actiu {
-    background-color: #8065ed;
-    border-color: #8065ed;
+    background-color: #293744;
+    border-color: #293744;
     color: white;
 }
 
 
-/* Graella de videojocs */
+/* Targetes de videojocs */
 
 .graella-jocs {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    gap: 20px;
 }
 
 .targeta-joc {
-    background-color: #191c27;
-    border: 1px solid #2e3240;
-    border-radius: 12px;
+    background-color: white;
+    border: 1px solid #e0e0dc;
+    border-radius: 6px;
     overflow: hidden;
-    transition: transform 0.3s, border-color 0.3s;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .targeta-joc:hover {
-    transform: translateY(-5px);
-    border-color: #8065ed;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.08);
 }
 
 .imatge-joc {
-    height: 155px;
+    height: 145px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 65px;
+    font-size: 58px;
+    background-color: #e7e9e8;
 }
 
 .targeta-joc:nth-child(4n+1) .imatge-joc {
-    background: linear-gradient(135deg, #39316e, #704a91);
+    background-color: #dce5e9;
 }
 
 .targeta-joc:nth-child(4n+2) .imatge-joc {
-    background: linear-gradient(135deg, #24526a, #327f87);
+    background-color: #e9e1d7;
 }
 
 .targeta-joc:nth-child(4n+3) .imatge-joc {
-    background: linear-gradient(135deg, #70404b, #b26656);
+    background-color: #e4e4d9;
 }
 
 .targeta-joc:nth-child(4n) .imatge-joc {
-    background: linear-gradient(135deg, #4c5530, #8b8550);
+    background-color: #e7dfe0;
 }
 
 .informacio-joc {
-    padding: 19px;
+    padding: 17px;
 }
 
 .informacio-joc h3 {
-    font-size: 19px;
-    margin-bottom: 8px;
+    font-size: 17px;
+    margin-bottom: 5px;
 }
 
 .categoria-joc {
-    color: #a895ff;
+    color: #b46b32;
     font-size: 13px;
-    margin-bottom: 10px;
+    font-weight: bold;
+    margin-bottom: 8px;
 }
 
 .descripcio-joc {
-    color: #b6b8c5;
-    font-size: 14px;
-    min-height: 45px;
+    color: #697078;
+    font-size: 13px;
+    min-height: 42px;
 }
 
 .preu-joc {
-    font-size: 20px;
-    color: #8de0b0;
+    font-size: 19px;
+    color: #28734e;
     font-weight: bold;
-    margin-top: 15px;
+    margin-top: 13px;
 }
 
 
-/* Missatges */
+/* Missatge sense resultats */
 
 .missatge {
-    color: #b6b8c5;
-    padding: 25px 0;
+    color: #697078;
+    padding: 20px 0;
 }
 
 
-/* Sobre nosaltres */
+/* Sobre el projecte */
 
 .seccio-sobre {
-    background-color: #171a24;
-    border-top: 1px solid #292d3a;
-    padding: 60px 0;
+    background-color: #e9e7e1;
+    border-top: 1px solid #dedbd3;
+    padding: 50px 0;
 }
 
 .seccio-sobre p {
-    color: #b6b8c5;
+    color: #575d64;
     max-width: 750px;
+    font-size: 15px;
 }
 
 
 /* Peu de pàgina */
 
 .peu {
-    padding: 28px 0;
+    background-color: #222831;
+    color: #c3c6cb;
+    padding: 23px 0;
     text-align: center;
-    color: #8e91a1;
     font-size: 13px;
 }
 
-.peu p + p {
-    margin-top: 5px;
-}
 
-
-/* Adaptació a mòbils */
+/* Adaptació a pantalles més xicotetes */
 
 @media (max-width: 800px) {
 
@@ -351,56 +364,43 @@ input {
         justify-content: center;
     }
 
-    .navegacio {
-        gap: 15px;
-    }
-
-    .frase-capcalera {
-        display: none;
-    }
-
     .portada-contingut {
         flex-direction: column;
-        text-align: center;
-    }
-
-    .portada h1 {
-        font-size: 36px;
-    }
-
-    .dibuix-portada {
-        width: 175px;
-        height: 175px;
-        font-size: 100px;
+        align-items: flex-start;
     }
 
     .graella-jocs {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dibuix-portada {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .frase-capcalera {
+        display: none;
     }
 }
 
 @media (max-width: 550px) {
 
     .navegacio {
-        font-size: 13px;
-        gap: 12px;
-    }
-
-    .portada {
-        padding: 60px 0;
+        gap: 13px;
+        font-size: 12px;
     }
 
     .portada h1 {
-        font-size: 30px;
+        font-size: 32px;
+    }
+
+    .graella-jocs {
+        grid-template-columns: 1fr;
     }
 
     .capcalera-seccio {
         flex-direction: column;
         align-items: flex-start;
-    }
-
-    .graella-jocs {
-        grid-template-columns: 1fr;
     }
 
 }
