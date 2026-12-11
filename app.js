@@ -1,69 +1,69 @@
-// Llista de videojocs de GameZone
+// Videojocs inclosos en el catàleg
 
 const jocs = [
     {
-        nom: "Aventures a la muntanya",
+        nom: "Minecraft",
         categoria: "aventura",
         tipus: "Aventura",
-        dibuix: "🏔️",
-        descripcio: "Explora nous llocs i supera diferents reptes.",
-        preu: 24.99
-    },
-    {
-        nom: "Carreres al límit",
-        categoria: "esports",
-        tipus: "Esports",
-        dibuix: "🏎️",
-        descripcio: "Participa en carreres i intenta arribar el primer.",
-        preu: 39.99
-    },
-    {
-        nom: "Defensa galàctica",
-        categoria: "accio",
-        tipus: "Acció",
-        dibuix: "🚀",
-        descripcio: "Protegeix la galàxia d'una invasió espacial.",
-        preu: 29.99
-    },
-    {
-        nom: "El regne perdut",
-        categoria: "aventura",
-        tipus: "Aventura",
-        dibuix: "🏰",
-        descripcio: "Descobreix els secrets d'un regne desconegut.",
-        preu: 34.99
-    },
-    {
-        nom: "Imperi antic",
-        categoria: "estrategia",
-        tipus: "Estratègia",
-        dibuix: "🏛️",
-        descripcio: "Construeix un imperi i administra els teus recursos.",
+        portada: "MC",
+        descripcio: "Explora, construeix i crea el teu propi món.",
         preu: 19.99
     },
     {
-        nom: "Campions del futbol",
-        categoria: "esports",
-        tipus: "Esports",
-        dibuix: "⚽",
-        descripcio: "Forma el teu equip i competeix per la victòria.",
-        preu: 44.99
-    },
-    {
-        nom: "Ciutat en perill",
+        nom: "Fortnite",
         categoria: "accio",
         tipus: "Acció",
-        dibuix: "💥",
-        descripcio: "Completa missions i protegeix la ciutat.",
-        preu: 27.99
+        portada: "FN",
+        descripcio: "Competeix contra altres jugadors i intenta ser l'últim.",
+        preu: 0.00
     },
     {
-        nom: "Granja tranquil·la",
+        nom: "Rocket League",
+        categoria: "esports",
+        tipus: "Esports",
+        portada: "RL",
+        descripcio: "Partides de futbol amb cotxes i molta velocitat.",
+        preu: 0.00
+    },
+    {
+        nom: "Forza Horizon 5",
+        categoria: "esports",
+        tipus: "Carreres",
+        portada: "FH5",
+        descripcio: "Condueix diferents cotxes i participa en carreres.",
+        preu: 29.99
+    },
+    {
+        nom: "Stardew Valley",
+        categoria: "estrategia",
+        tipus: "Simulació",
+        portada: "SV",
+        descripcio: "Cuida la teua granja i descobreix la vida del poble.",
+        preu: 13.99
+    },
+    {
+        nom: "Hades",
+        categoria: "accio",
+        tipus: "Acció",
+        portada: "H",
+        descripcio: "Enfronta't a diferents enemics en el món dels déus.",
+        preu: 24.99
+    },
+    {
+        nom: "Civilization VI",
         categoria: "estrategia",
         tipus: "Estratègia",
-        dibuix: "🌾",
-        descripcio: "Organitza una granja i fes créixer el teu negoci.",
-        preu: 14.99
+        portada: "CIV VI",
+        descripcio: "Construeix una civilització i fes-la créixer.",
+        preu: 29.99
+    },
+    {
+        nom: "The Legend of Zelda: Breath of the Wild",
+        categoria: "aventura",
+        tipus: "Aventura",
+        portada: "ZELDA",
+        descripcio: "Explora un món obert ple de llocs per descobrir.",
+        preu: 49.99
     }
 ];
 
@@ -79,13 +79,16 @@ const filtres = document.querySelectorAll(".filtre");
 let categoriaActual = "tots";
 
 
-// Mostrar els videojocs segons la cerca i la categoria
+// Mostrar els videojocs
 
 function mostrarJocs() {
+
     const text = buscador.value.trim().toLowerCase();
 
     const jocsFiltrats = jocs.filter(function(joc) {
+
         const coincideixNom = joc.nom.toLowerCase().includes(text);
+
         const coincideixCategoria =
             categoriaActual === "tots" ||
             joc.categoria === categoriaActual;
@@ -96,31 +99,33 @@ function mostrarJocs() {
     llistaJocs.innerHTML = "";
 
     jocsFiltrats.forEach(function(joc) {
+
         const targeta = document.createElement("article");
         targeta.className = "targeta-joc";
 
         targeta.innerHTML = `
-            <div class="imatge-joc">${joc.dibuix}</div>
+            <div class="imatge-joc">${joc.portada}</div>
 
             <div class="informacio-joc">
                 <h3>${joc.nom}</h3>
                 <p class="categoria-joc">${joc.tipus}</p>
                 <p class="descripcio-joc">${joc.descripcio}</p>
-                <p class="preu-joc">${joc.preu.toFixed(2).replace(".", ",")} €</p>
+                <p class="preu-joc">
+                    Preu orientatiu: ${joc.preu.toFixed(2).replace(".", ",")} €
+                </p>
             </div>
         `;
 
         llistaJocs.appendChild(targeta);
     });
 
-    recompteJocs.textContent =
-        jocsFiltrats.length + " videojocs";
+    recompteJocs.textContent = jocsFiltrats.length + " videojocs";
 
     senseResultats.hidden = jocsFiltrats.length > 0;
 }
 
 
-// Buscar videojocs
+// Buscar per nom
 
 buscador.addEventListener("input", mostrarJocs);
 
@@ -128,6 +133,7 @@ buscador.addEventListener("input", mostrarJocs);
 // Filtrar per categoria
 
 filtres.forEach(function(boto) {
+
     boto.addEventListener("click", function() {
 
         categoriaActual = boto.dataset.categoria;
@@ -143,6 +149,6 @@ filtres.forEach(function(boto) {
 });
 
 
-// Mostrar tots els videojocs en obrir la pàgina
+// Mostrar tots els jocs en obrir la pàgina
 
 mostrarJocs();
