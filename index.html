@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="GameZone, una xicoteta botiga de videojocs.">
+
+    <title>GameZone - Botiga de videojocs</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="capcalera">
+        <div class="contenidor capcalera-contingut">
+
+            <a href="#inici" class="logo">
+                🎮 GameZone
+            </a>
+
+            <nav class="navegacio">
+                <a href="#inici">Inici</a>
+                <a href="#cataleg">Catàleg</a>
+                <a href="#sobre-nosaltres">Sobre nosaltres</a>
+            </nav>
+
+            <span class="frase-capcalera">
+                La teua botiga de videojocs
+            </span>
+
+        </div>
+    </header>
+
+
+    <main id="contingut">
+
+        <section class="portada" id="inici">
+            <div class="contenidor portada-contingut">
+
+                <div class="portada-text">
+
+                    <p class="etiqueta">EL TEU ESPAI GAMER</p>
+
+                    <h1>Troba el teu pròxim videojoc</h1>
+
+                    <p>
+                        T'agraden els videojocs? Descobreix el nostre
+                        catàleg i troba noves aventures per a jugar.
+                    </p>
+
+                    <a href="#cataleg" class="boto-principal">
+                        Veure catàleg
+                    </a>
+
+                </div>
+
+                <div class="dibuix-portada" aria-hidden="true">
+                    🕹️
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="seccio-cataleg" id="cataleg">
+            <div class="contenidor">
+
+                <div class="capcalera-seccio">
+
+                    <div>
+                        <p class="etiqueta">ELS NOSTRES JOCS</p>
+                        <h2>Catàleg de videojocs</h2>
+
+                        <p>
+                            Ací pots consultar alguns dels videojocs disponibles.
+                        </p>
+                    </div>
+
+                    <p id="recompte-jocs" class="recompte-jocs"></p>
+
+                </div>
+
+
+                <div class="controls-cataleg">
+
+                    <label for="buscador">Buscar un videojoc:</label>
+
+                    <input
+                        type="search"
+                        id="buscador"
+                        placeholder="Escriu el nom del videojoc..."
+                    >
+
+                </div>
+
+
+                <div class="filtres">
+
+                    <button class="filtre actiu" data-categoria="tots" type="button">
+                        Tots
+                    </button>
+
+                    <button class="filtre" data-categoria="accio" type="button">
+                        Acció
+                    </button>
+
+                    <button class="filtre" data-categoria="aventura" type="button">
+                        Aventura
+                    </button>
+
+                    <button class="filtre" data-categoria="esports" type="button">
+                        Esports
+                    </button>
+
+                    <button class="filtre" data-categoria="estrategia" type="button">
+                        Estratègia
+                    </button>
+
+                </div>
+
+
+                <div id="llista-jocs" class="graella-jocs">
+                </div>
+
+                <p id="sense-resultats" class="missatge" hidden>
+                    No s'han trobat videojocs.
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="seccio-sobre" id="sobre-nosaltres">
+            <div class="contenidor">
+
+                <h2>Sobre GameZone</h2>
+
+                <p>
+                    GameZone és una xicoteta botiga de videojocs creada
+                    com a projecte de classe. La idea és tindre un catàleg
+                    senzill on poder consultar diferents jocs, buscar-los
+                    i filtrar-los per categoria.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="peu">
+        <div class="contenidor">
+
+            <p>© 2026 GameZone</p>
+
+            <p>Projecte web realitzat amb HTML, CSS i JavaScript.</p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
